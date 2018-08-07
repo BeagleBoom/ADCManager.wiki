@@ -44,6 +44,10 @@ Now you can start the firmware by running:
 modprobe pru_rproc
 ```
 
+## Communicate with Linux process
+
+The ADCManager-process and the PRU-firmware are communicating via a RPMsg. An detailed explanation how it works can be found [here](http://processors.wiki.ti.com/index.php/PRU-ICSS_Remoteproc_and_RPMsg).
+
 ## PRU - ADC communication via SPI
 
 The ADC "[__ADC5592__](https://github.com/BeagleBoom/ADCManager/blob/master/docs/Hardware/AD5592R.pdf)" has an SPI-Interface for communication. Therefor, the SPI-protocoll had to be implemented.
